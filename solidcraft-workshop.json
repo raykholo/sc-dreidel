@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "id": "dreidel",
+  "name": "Dreidel",
+  "kind": "model",
+  "version": "1.0.0",
+  "licence": "MIT",
+  "min_app_version": "0.60.0",
+  "summary": "A blue and silver dreidel custom view navigator.",
+  "description": "README.md",
+  "category": "other",
+  "tags": [
+    "view-navigator",
+    "navigator",
+    "dreidel"
+  ],
+  "files": [
+    {
+      "path": "dreidel.sc",
+      "role": "design"
+    },
+    {
+      "path": "docs/iso.png",
+      "role": "image"
+    },
+    {
+      "path": "docs/front.png",
+      "role": "image"
+    },
+    {
+      "path": "docs/top.png",
+      "role": "image"
+    },
+    {
+      "path": "docs/dark-iso.png",
+      "role": "image"
+    }
+  ]
+}

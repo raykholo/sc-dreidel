@@ -1,0 +1,28 @@
+{
+  "body_count": 1,
+  "triangles": 3442,
+  "chord_mm": 0.068,
+  "thinness_ratio": 1.619047619047619,
+  "widths_mm": [
+    42.00000000000001,
+    42.0,
+    68.0,
+    49.49747468305833,
+    49.49747468305833,
+    51.901637739092585,
+    51.901637739092585,
+    51.901637739092585,
+    51.901637739092585,
+    55.42562584220409,
+    55.42562584220408,
+    55.425625842204084,
+    55.42562584220409
+  ],
+  "view_normals": 26,
+  "letters": [
+    "Front נ: outward, upright, joined",
+    "Right ג: outward, upright, joined",
+    "Back ה: outward, upright, joined",
+    "Left ש: outward, upright, joined"
+  ]
+}

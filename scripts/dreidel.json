@@ -1,0 +1,483 @@
+[
+  {
+    "command": "solid.box",
+    "params": {
+      "length": 40,
+      "width": 40,
+      "height": 40,
+      "center": [
+        0,
+        0,
+        30
+      ],
+      "body_name": "Dreidel",
+      "name": "Four sided body"
+    }
+  },
+  {
+    "command": "solid.vertex_chamfer",
+    "params": {
+      "vertices": [
+        [
+          -20,
+          -20,
+          10
+        ],
+        [
+          -20,
+          -20,
+          50
+        ],
+        [
+          -20,
+          20,
+          10
+        ],
+        [
+          -20,
+          20,
+          50
+        ],
+        [
+          20,
+          -20,
+          10
+        ],
+        [
+          20,
+          -20,
+          50
+        ],
+        [
+          20,
+          20,
+          10
+        ],
+        [
+          20,
+          20,
+          50
+        ]
+      ],
+      "distance": 12,
+      "body": "Dreidel",
+      "name": "Eight corner views"
+    }
+  },
+  {
+    "command": "solid.chamfer",
+    "params": {
+      "edges": [
+        [
+          -20,
+          -20,
+          30
+        ],
+        [
+          -20,
+          0,
+          10
+        ],
+        [
+          0,
+          -20,
+          10
+        ],
+        [
+          -20,
+          20,
+          30
+        ],
+        [
+          -20,
+          0,
+          50
+        ],
+        [
+          0,
+          -20,
+          50
+        ],
+        [
+          20,
+          -20,
+          30
+        ],
+        [
+          20,
+          0,
+          10
+        ],
+        [
+          0,
+          20,
+          10
+        ],
+        [
+          20,
+          20,
+          30
+        ],
+        [
+          20,
+          0,
+          50
+        ],
+        [
+          0,
+          20,
+          50
+        ]
+      ],
+      "distance": 5,
+      "body": "Dreidel",
+      "name": "Twelve edge views"
+    }
+  },
+  {
+    "command": "solid.cone",
+    "params": {
+      "radius": 0.9,
+      "top_radius": 14,
+      "height": 17,
+      "base": [
+        0,
+        0,
+        -6
+      ],
+      "axis": "Z",
+      "operation": "join",
+      "targets": [
+        "Dreidel"
+      ],
+      "name": "Spinning point"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": 9,
+      "width": 9,
+      "height": 13,
+      "center": [
+        0,
+        0,
+        55.5
+      ],
+      "operation": "join",
+      "targets": [
+        "Dreidel"
+      ],
+      "name": "Stem"
+    }
+  },
+  {
+    "command": "sketch.create",
+    "params": {
+      "plane": {
+        "origin": [
+          0,
+          -19.8,
+          30
+        ],
+        "x_dir": [
+          1,
+          0,
+          0
+        ],
+        "y_dir": [
+          0,
+          0,
+          1
+        ]
+      },
+      "name": "Front glyph"
+    }
+  },
+  {
+    "command": "sketch.text",
+    "params": {
+      "text": "נ",
+      "at": [
+        0,
+        0
+      ],
+      "height": 27,
+      "font": "/var/home/ray/builds/workshop/sc-dreidel/fonts/DroidSansHebrew-Bold.ttf",
+      "align": "center",
+      "vertical_align": "middle"
+    }
+  },
+  {
+    "command": "sketch.finish",
+    "params": {}
+  },
+  {
+    "command": "solid.extrude",
+    "params": {
+      "distance": 1.2,
+      "operation": "join",
+      "targets": [
+        "Dreidel"
+      ],
+      "name": "Front silver letter"
+    }
+  },
+  {
+    "command": "sketch.create",
+    "params": {
+      "plane": {
+        "origin": [
+          19.8,
+          0,
+          30
+        ],
+        "x_dir": [
+          0,
+          1,
+          0
+        ],
+        "y_dir": [
+          0,
+          0,
+          1
+        ]
+      },
+      "name": "Right glyph"
+    }
+  },
+  {
+    "command": "sketch.text",
+    "params": {
+      "text": "ג",
+      "at": [
+        0,
+        0
+      ],
+      "height": 27,
+      "font": "/var/home/ray/builds/workshop/sc-dreidel/fonts/DroidSansHebrew-Bold.ttf",
+      "align": "center",
+      "vertical_align": "middle"
+    }
+  },
+  {
+    "command": "sketch.finish",
+    "params": {}
+  },
+  {
+    "command": "solid.extrude",
+    "params": {
+      "distance": 1.2,
+      "operation": "join",
+      "targets": [
+        "Dreidel"
+      ],
+      "name": "Right silver letter"
+    }
+  },
+  {
+    "command": "sketch.create",
+    "params": {
+      "plane": {
+        "origin": [
+          0,
+          19.8,
+          30
+        ],
+        "x_dir": [
+          -1,
+          0,
+          0
+        ],
+        "y_dir": [
+          0,
+          0,
+          1
+        ]
+      },
+      "name": "Back glyph"
+    }
+  },
+  {
+    "command": "sketch.text",
+    "params": {
+      "text": "ה",
+      "at": [
+        0,
+        0
+      ],
+      "height": 27,
+      "font": "/var/home/ray/builds/workshop/sc-dreidel/fonts/DroidSansHebrew-Bold.ttf",
+      "align": "center",
+      "vertical_align": "middle"
+    }
+  },
+  {
+    "command": "sketch.finish",
+    "params": {}
+  },
+  {
+    "command": "solid.extrude",
+    "params": {
+      "distance": 1.2,
+      "operation": "join",
+      "targets": [
+        "Dreidel"
+      ],
+      "name": "Back silver letter"
+    }
+  },
+  {
+    "command": "sketch.create",
+    "params": {
+      "plane": {
+        "origin": [
+          -19.8,
+          0,
+          30
+        ],
+        "x_dir": [
+          0,
+          -1,
+          0
+        ],
+        "y_dir": [
+          0,
+          0,
+          1
+        ]
+      },
+      "name": "Left glyph"
+    }
+  },
+  {
+    "command": "sketch.text",
+    "params": {
+      "text": "ש",
+      "at": [
+        0,
+        0
+      ],
+      "height": 27,
+      "font": "/var/home/ray/builds/workshop/sc-dreidel/fonts/DroidSansHebrew-Bold.ttf",
+      "align": "center",
+      "vertical_align": "middle"
+    }
+  },
+  {
+    "command": "sketch.finish",
+    "params": {}
+  },
+  {
+    "command": "solid.extrude",
+    "params": {
+      "distance": 1.2,
+      "operation": "join",
+      "targets": [
+        "Dreidel"
+      ],
+      "name": "Left silver letter"
+    }
+  },
+  {
+    "command": "appearance.assign",
+    "params": {
+      "bodies": [
+        "Dreidel"
+      ],
+      "color": "#1856b5",
+      "name": "Classic blue"
+    }
+  },
+  {
+    "command": "appearance.assign",
+    "params": {
+      "body": "Dreidel",
+      "faces": [
+        "F7:side:l1",
+        "F7:side:l2",
+        "F7:side:l3",
+        "F7:side:l4",
+        "F7:side:n1",
+        "F7:side:n2",
+        "F7:side:n3",
+        "F7:side:l5",
+        "F7:side:l6",
+        "F7:side:l7",
+        "F7:side:n4",
+        "F7:side:n5",
+        "F7:side:n6",
+        "F7:top",
+        "F7:side:l8",
+        "F9:side:l4",
+        "F9:side:l5",
+        "F9:side:n8",
+        "F9:side:n9",
+        "F9:side:n10",
+        "F9:side:l6",
+        "F9:side:n11",
+        "F9:side:n12",
+        "F9:side:n13",
+        "F9:side:l7",
+        "F9:side:l8",
+        "F9:side:l9",
+        "F9:side:n1",
+        "F9:side:n2",
+        "F9:side:n3",
+        "F9:side:l1",
+        "F9:side:l2",
+        "F9:side:l3",
+        "F9:side:n4",
+        "F9:side:n5",
+        "F9:side:n6",
+        "F9:top",
+        "F9:side:n7",
+        "F11:side:l3",
+        "F11:side:l4",
+        "F11:side:l1",
+        "F11:top#[F11:side:l1,F11:side:l2,F11:side:l3,F11:side:l4]",
+        "F11:side:l2",
+        "F11:side:l5",
+        "F11:side:l6",
+        "F11:side:n1",
+        "F11:side:n2",
+        "F11:side:l7",
+        "F11:side:l8",
+        "F11:side:l9",
+        "F11:side:n3",
+        "F11:side:n4",
+        "F11:top#[F11:side:l10,F11:side:l5,F11:side:l6,F11:side:l7,F11:side:l8,F11:side:l9,F11:side:n1,F11:side:n2,F11:side:n3,F11:side:n4]",
+        "F11:side:l10",
+        "F13:side:n10",
+        "F13:side:l9",
+        "F13:side:l10",
+        "F13:side:l11",
+        "F13:side:l12",
+        "F13:side:n11",
+        "F13:side:n12",
+        "F13:side:n13",
+        "F13:side:l13",
+        "F13:side:l1",
+        "F13:side:l2",
+        "F13:side:n1",
+        "F13:side:n2",
+        "F13:side:n3",
+        "F13:side:l3",
+        "F13:side:l4",
+        "F13:side:l5",
+        "F13:side:n4",
+        "F13:side:n5",
+        "F13:side:n6",
+        "F13:side:l6",
+        "F13:side:l7",
+        "F13:side:l8",
+        "F13:side:n7",
+        "F13:side:n8",
+        "F13:top",
+        "F13:side:n9"
+      ],
+      "color": "#d7dce5",
+      "name": "Silver letters"
+    }
+  }
+]
