@@ -24,15 +24,19 @@ for d in itertools.product((-1,0,1),repeat=3):
 cmds=read('scripts/dreidel.json')
 labels=[]
 expected=[('Front','נ',[0,-1,0],[1,0,0]),('Right','ג',[1,0,0],[0,1,0]),('Back','ה',[0,1,0],[-1,0,0]),('Left','ש',[-1,0,0],[0,-1,0])]
-for j,(side,glyph,n,right) in enumerate(expected):
+for side,glyph,n,right in expected:
  i=next(i for i,c in enumerate(cmds) if c['command']=='sketch.create' and c['params']['name']==side+' glyph')
  plane=cmds[i]['params']['plane']; text=cmds[i+1]['params']; extrude=cmds[i+3]['params']
  assert text['text']==glyph and text.get('angle',0)==0
  assert plane['x_dir']==right and plane['y_dir']==[0,0,1] and cross(right,[0,0,1])==n
- assert extrude['operation']=='join' and extrude['targets']==['Dreidel']
- fs=[f for f in faces if f['name'].split(':')[0]==f'F{7+2*j}']
- assert fs and any(dot(f['centroid'],n)>20.1 for f in fs), f'{side}: no raised glyph'
- labels.append(f'{side} {glyph}: outward, upright, joined')
+ assert extrude['operation']=='cut' and extrude['targets']==['Dreidel']
+ # Engraved: mesh points recessed below this face, and their box centred on it.
+ pts=[v for v in p if 18.6<dot(v,n)<19.95 and abs(v[2]-30)<16 and abs(dot(v,right))<16]
+ assert pts, f'{side}: no engraved letter'
+ xs=[dot(v,right) for v in pts]; zs=[v[2] for v in pts]
+ cx=(min(xs)+max(xs))/2; cz=(min(zs)+max(zs))/2-30
+ assert abs(cx)<0.5 and abs(cz)<0.5, f'{side}: letter off centre by ({cx:.2f}, {cz:.2f}) mm'
+ labels.append(f'{side} {glyph}: engraved, upright, centred within ({cx:.2f}, {cz:.2f}) mm, {max(zs)-min(zs):.1f} mm tall')
 result=dict(body_count=1,triangles=tris,chord_mm=0.068,thinness_ratio=ratio,widths_mm=widths,view_normals=26,letters=labels)
 (R/'docs/check-results.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n')
 print(json.dumps(result,ensure_ascii=False))
