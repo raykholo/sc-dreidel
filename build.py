@@ -34,7 +34,7 @@ off = json.loads((ROOT/'.lane/offsets.json').read_text()) if '--letters-at' in s
 for side,letter,origin,xd in SIDES:
  dx,dz = off.get(side,[0,0])
  add('sketch.create', plane=dict(origin=origin,x_dir=xd,y_dir=[0,0,1]), name=side+' glyph')
- add('sketch.text', text=letter, at=[dx,dz], height=27, font=str(ROOT/'fonts/DroidSansHebrew-Bold.ttf'), align='center', vertical_align='middle')
+ add('sketch.text', text=letter, at=[dx,dz], height=27, font='fonts/DroidSansHebrew-Bold.ttf', align='center', vertical_align='middle')
  add('sketch.finish')
  if off:
   add('solid.extrude', distance=1.2, direction='reverse', operation='cut', targets=[B], name=side+' engraved letter')

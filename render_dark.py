@@ -2,7 +2,7 @@
 """Composite a CLI transparent RGBA snapshot on a charcoal background, stdlib only."""
 import pathlib, subprocess, os, struct, zlib, binascii
 R=pathlib.Path(__file__).resolve().parent
-subprocess.run([os.environ.get('SOLIDCRAFT_CLI','/var/home/ray/.local/bin/solidcraft-cli'),'snapshot',str(R/'dreidel.sc'),'--out',str(R/'.lane/transparent.png'),'--view','iso','--width','900','--height','900','--transparent','--no-grid','--no-axes'],check=True)
+subprocess.run([os.environ.get('SOLIDCRAFT_CLI','solidcraft-cli'),'snapshot',str(R/'dreidel.sc'),'--out',str(R/'.lane/transparent.png'),'--view','iso','--width','900','--height','900','--transparent','--no-grid','--no-axes'],check=True)
 b=(R/'.lane/transparent.png').read_bytes(); pos=8; data=b''
 while pos<len(b):
  n=struct.unpack('>I',b[pos:pos+4])[0]; t=b[pos+4:pos+8]; c=b[pos+8:pos+8+n];pos+=12+n

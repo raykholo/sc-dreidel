@@ -239,7 +239,7 @@
         5.152
       ],
       "height": 27,
-      "font": "/var/home/ray/builds/workshop/sc-dreidel/fonts/DroidSansHebrew-Bold.ttf",
+      "font": "fonts/DroidSansHebrew-Bold.ttf",
       "align": "center",
       "vertical_align": "middle"
     }
@@ -292,7 +292,7 @@
         5.152
       ],
       "height": 27,
-      "font": "/var/home/ray/builds/workshop/sc-dreidel/fonts/DroidSansHebrew-Bold.ttf",
+      "font": "fonts/DroidSansHebrew-Bold.ttf",
       "align": "center",
       "vertical_align": "middle"
     }
@@ -345,7 +345,7 @@
         5.152
       ],
       "height": 27,
-      "font": "/var/home/ray/builds/workshop/sc-dreidel/fonts/DroidSansHebrew-Bold.ttf",
+      "font": "fonts/DroidSansHebrew-Bold.ttf",
       "align": "center",
       "vertical_align": "middle"
     }
@@ -398,7 +398,7 @@
         5.22
       ],
       "height": 27,
-      "font": "/var/home/ray/builds/workshop/sc-dreidel/fonts/DroidSansHebrew-Bold.ttf",
+      "font": "fonts/DroidSansHebrew-Bold.ttf",
       "align": "center",
       "vertical_align": "middle"
     }

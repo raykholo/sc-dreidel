@@ -2,7 +2,7 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 mkdir -p .lane docs scripts
-CLI=${SOLIDCRAFT_CLI:-/var/home/ray/.local/bin/solidcraft-cli}
+CLI=${SOLIDCRAFT_CLI:-solidcraft-cli}
 export XDG_CACHE_HOME="$PWD/.lane/cache" XDG_CONFIG_HOME="$PWD/.lane/config" XDG_DATA_HOME="$PWD/.lane/data"
 # 1. Measure: raised letters at the font's own placement, find each letter's box.
 python3 build.py

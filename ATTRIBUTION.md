@@ -1,7 +1,7 @@
 # Attribution
 
-| Name | Author | Licence | Source path |
+| Name | Author | Licence | Source |
 | --- | --- | --- | --- |
-| Droid Sans Hebrew Bold | The Android Open Source Project | Apache-2.0 | `/usr/share/fonts/google-droid-sans-fonts/DroidSansHebrew-Bold.ttf` |
+| Droid Sans Hebrew Bold | The Android Open Source Project | Apache-2.0 | Droid fonts, Android Open Source Project |
 
 The unmodified font is in `fonts/DroidSansHebrew-Bold.ttf`; its accompanying licence and copyright notice are in `fonts/NOTICE`. The full Apache licence is also in `LICENSE-APACHE`.
